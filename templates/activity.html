@@ -30,7 +30,8 @@
         </div>
         <div class="field">
           <label for="student_id">学号</label>
-          <input name="student_id" id="student_id" type="text" inputmode="numeric" placeholder="请输入学号" required>
+          <input name="student_id" id="student_id" type="text" inputmode="numeric" placeholder="请输入学号" aria-describedby="student-hint" required>
+          <p id="student-hint" style="margin-left:80px; color:#888; font-size:13px;">提示：学号需为11位数字</p>
         </div>
         <div class="field">
           <label for="college">学院</label>
