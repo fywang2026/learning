@@ -1,0 +1,15 @@
+{% macro icon(name) -%}
+<svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <use href="{{ url_for('static', filename='icons.svg') }}#{{ name }}"></use>
+</svg>
+{%- endmacro %}
+
+{% macro poster(activity) -%}
+<div class="poster" aria-hidden="true">
+  <svg viewBox="0 0 360 136" preserveAspectRatio="xMidYMid slice">
+    <use href="{{ url_for('static', filename='posters.svg') }}#scene-{{ (activity.id - 1) % 6 + 1 }}"></use>
+  </svg>
+  <div class="date-tile"><b>{{ activity.date[8:10] }}</b><span>{{ activity.date[5:7]|int }} 月</span></div>
+</div>
+{%- endmacro %}

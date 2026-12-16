@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# 报名信息只保留在本机，首条报名会自动创建此文件。
+/data/signups.json

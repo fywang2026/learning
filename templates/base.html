@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}近期活动{% endblock %} · 中传校园活动报名系统</title>
+  <link rel="icon" href="{{ url_for('static', filename='campus.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  {% from "_components.html" import icon, poster %}
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="{{ url_for('index') }}">
+        <img src="{{ url_for('static', filename='campus.svg') }}" width="40" height="40" alt="">
+        <span>中国传媒大学</span><span class="system-name">校园活动报名系统</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="{{ url_for('index') }}" {% if request.endpoint == 'index' %}aria-current="page"{% endif %}>活动列表</a>
+        <button type="button" onclick="document.getElementById('guide').showModal()">{{ icon('guide') }}报名须知</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">{% block content %}{% endblock %}</main>
+  <footer class="wrap">
+    <span>中国传媒大学 · 校园活动报名系统</span>
+    <a href="{{ url_for('api_events') }}">活动数据 API {{ icon('external') }}</a>
+  </footer>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <h2 id="guide-title">报名须知</h2>
+    <ol>
+      <li>选择活动，核对时间和地点后填写报名表。</li>
+      <li>姓名、学号和学院均为必填项。一个学号在同一场活动中只能报名一次。</li>
+      <li>提交后请查看页面提示。报名成功后，姓名会出现在该活动的已报名名单中。</li>
+    </ol>
+    <form method="dialog"><button class="primary">知道了</button></form>
+  </dialog>
+</body>
+</html>

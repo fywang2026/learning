@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <path id="star" d="M0-8Q1-1 7 0Q1 1 0 8Q-1 1-7 0Q-1-1 0-8"/>
+    <g id="reel">
+      <circle r="29" fill="#323551"/><circle r="25" fill="#fbe0a9"/>
+      <g fill="#41445c">
+        <circle cy="-16" r="6"/><circle cx="-15" cy="-5" r="6"/><circle cx="15" cy="-5" r="6"/>
+        <circle cx="-10" cy="13" r="6"/><circle cx="10" cy="13" r="6"/><circle r="4"/>
+      </g>
+    </g>
+    <g id="tree">
+      <path d="M-20 0 0-59 20 0Z"/><path d="M0-54 20 0H0" fill="#193c46" opacity=".27"/>
+    </g>
+    <path id="note" d="M0 0v-28l23-6v27a7 5-20 1 1-3-4v-15L3-22V0a7 5-20 1 1-3-4Z"/>
+    <g id="leaf">
+      <path d="M0 0Q-22-15-11-36Q9-25 0 0Z"/><path d="M-11-36 0 0" stroke="#faf2df" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <!-- 电影放映机 -->
+  <g id="scene-1">
+    <path fill="#ffdfce" d="M0 0h360v136H0z"/>
+    <path d="M0 128 278 65 0 16" fill="#fff4d4"/>
+    <circle cx="305" cy="68" r="102" fill="#f7b4a0"/>
+    <path d="M0 123q113-24 183-5t177-12v30H0" fill="#ed927d"/>
+    <g transform="translate(247 80) rotate(-7)">
+      <path d="M7-23C48-42 62 40 127-10" fill="none" stroke="#49364a" stroke-width="20"/>
+      <path d="M7-23C48-42 62 40 127-10" fill="none" stroke="#ffdba8" stroke-dasharray="6 4" stroke-width="13"/>
+      <path d="M-20 23  -32 49M13 22l15 27" stroke="#35354c" stroke-width="7"/>
+      <use xlink:href="#reel" x="-22" y="-37"/><use xlink:href="#reel" x="32" y="-30" transform="scale(.85)"/>
+      <rect x="-47" y="-14" width="93" height="48" rx="8" fill="#bd3e38"/>
+      <rect x="-47" y="-16" width="84" height="43" rx="7" fill="#e45e44"/>
+      <path d="M-42-3h-13l-19-11v39l19-10h13" fill="#34334b"/>
+      <rect x="-77" y="-15" width="7" height="41" rx="2" fill="#55465a"/>
+      <path stroke="#90393d" stroke-width="3" d="M-30-3h21M-30 3h21M-30 9h21"/>
+      <circle cx="18" cy="6" r="9" fill="#ffbe68"/><circle cx="18" cy="6" r="4" fill="#fff4d1"/>
+    </g>
+    <g fill="#ed9b43"><use xlink:href="#star" x="106" y="54"/><use xlink:href="#star" x="144" y="94"/></g>
+    <g fill="#fff7dc"><use xlink:href="#star" x="313" y="23"/><use xlink:href="#star" x="335" y="50"/></g>
+    <path d="m94 91 10-3m23-22 13 5m18-36 7 6" stroke="#eb8266" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- 播客话筒 -->
+  <g id="scene-2">
+    <path fill="#dce9fc" d="M0 0h360v136H0z"/>
+    <circle cx="230" cy="93" r="104" fill="#c0d5fb"/>
+    <path fill="#90aee5" d="M0 126c60-49 112-33 166-11C258 154 312 59 360 90v46H0"/>
+    <path d="M65 80v5m9-18v27m9-43v49m9-42v32m9-14v5m9-20v31m9-51v70m9-61v51m9-43v32m9-23v13m9-28v43m9-55v69m9-48v26m9-16v8m96-13v8m9-18v30m9-44v54m9-40v25m9-13v6m9-26v40m9-54v67m9-48v31m9-19v7" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    <path d="M227 114q-27-54-55-46t-9 37c8 11 21-3 8-8-21-7-26 43-80 39" stroke="#394875" stroke-width="3" fill="none"/>
+    <path d="M231 85v39m-24 1h48" stroke="#283a63" stroke-width="9" stroke-linecap="round"/>
+    <g transform="translate(232 56) rotate(15)">
+      <path d="M-35 2v6a35 35 0 0 0 70 0V2" fill="none" stroke="#293962" stroke-width="6"/>
+      <rect x="-26" y="-40" width="52" height="73" rx="25" fill="#2d4273"/>
+      <rect x="-26" y="-40" width="45" height="70" rx="22" fill="#4564a4"/>
+      <path d="M-17-15h34m-34 8h34m-34 8h34M-13-23h26" stroke="#b3d6ff" stroke-width="4" stroke-linecap="round"/>
+      <circle cy="15" r="5" fill="#ffb97b"/>
+      <circle cx="-35" cy="4" r="5" fill="#ffbf7e"/><circle cx="35" cy="4" r="5" fill="#ffbf7e"/>
+    </g>
+    <g fill="#587bc4"><use xlink:href="#star" x="150" y="26"/><use xlink:href="#star" x="311" y="25"/></g>
+    <path d="m273 32 15-8m-11 17 15-1" stroke="#ef945b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- 冬日相机 -->
+  <g id="scene-3">
+    <path fill="#d6ede8" d="M0 0h360v136H0z"/>
+    <circle cx="137" cy="46" r="29" fill="#ffca78"/>
+    <path d="m0 110 92-60 58 35 40-38 34 27 55-46 81 59v49H0" fill="#aad5cc"/>
+    <path d="m0 84 55-17 82 39 54-14 99-29 70-11v84H0" fill="#80b8ad"/>
+    <path d="M0 87q65 17 142 24t218-42v67H0" fill="#e7f4ed"/>
+    <g fill="#509382"><use xlink:href="#tree" x="61" y="134"/><use xlink:href="#tree" x="105" y="125"/><use xlink:href="#tree" x="327" y="108"/></g>
+    <path d="M0 134q86-26 171-16t189-22v40H0" fill="#a4cfc1"/>
+    <g transform="translate(229 83) rotate(-10)">
+      <path d="M49 5C108-46 104 75 38 55" stroke="#a66445" stroke-width="6" fill="none"/>
+      <rect x="-54" y="-43" width="23" height="10" rx="3" fill="#234551"/>
+      <path d="m-30-33 9-16h42l10 16" fill="#254b54"/>
+      <rect x="-65" y="-36" width="130" height="78" rx="9" fill="#223d49"/>
+      <path d="M-65-14v-13q0-9 9-9H56q9 0 9 9v13" fill="#fff0cc"/>
+      <path d="M-58-9h21v44h-21" fill="#395964"/>
+      <circle cx="5" cy="4" r="35" fill="#fcf3d6"/><circle cx="5" cy="4" r="30" fill="#1e3546"/>
+      <circle cx="5" cy="4" r="23" fill="#51727b"/><circle cx="5" cy="4" r="16" fill="#203745"/>
+      <circle cx="-2" cy="-4" r="6" fill="#badbd7"/><circle cx="14" cy="10" r="2.8" fill="#8aacb3"/>
+      <rect x="40" y="-30" width="16" height="9" rx="2" fill="#405767"/><circle cx="-45" cy="-24" r="5" fill="#ec7248"/>
+    </g>
+    <g fill="white"><use xlink:href="#star" x="162" y="68"/><use xlink:href="#star" x="309" y="29"/><use xlink:href="#star" x="79" y="29"/></g>
+  </g>
+
+  <!-- 版画和滚筒 -->
+  <g id="scene-4">
+    <path fill="#eee5f9" d="M0 0h360v136H0z"/>
+    <path d="M0 125c47-45 76 0 121-62S178 13 221 0h139v136H0" fill="#d8c6f2"/>
+    <path d="m45 136 84-68 56 68m87 0 88-113v113" fill="#bfa7e5"/>
+    <g transform="translate(220 72) rotate(14)">
+      <path d="M-65-52h126V64H-65Z" fill="#7960a4"/>
+      <path d="M-67-58H58V58H-67Z" fill="#fff9e6"/>
+      <path d="M-58-49h107V48H-58Z" fill="#a089d3"/>
+      <circle cx="14" cy="-22" r="19" fill="#ffc469"/>
+      <path d="M-58 24q28-36 51-11T49 4v44H-58" fill="#f1968b"/>
+      <path d="M-58 16q22 37 54 12t53-4v24H-58" fill="#594482"/>
+      <g fill="#edf5c7">
+        <use xlink:href="#leaf" transform="translate(-28 5) rotate(-24) scale(.84)"/>
+        <use xlink:href="#leaf" transform="translate(-28 4) rotate(50) scale(.75)"/>
+        <use xlink:href="#leaf" transform="translate(-26 22) rotate(75) scale(.69)"/>
+        <path d="m-25 39-6-62" stroke="#edf5c7" stroke-width="2"/>
+      </g>
+    </g>
+    <g transform="translate(132 52) rotate(-24)">
+      <path d="M-34 0v23h68V0M0 23v26" stroke="#4b3969" stroke-width="4" fill="none"/>
+      <rect x="-29" y="-14" width="58" height="30" rx="4" fill="#dc675e"/>
+      <rect x="-29" y="-14" width="58" height="21" rx="5" fill="#fb937b"/>
+      <rect x="-9" y="35" width="18" height="57" rx="8" fill="#534371"/>
+      <path d="M-19-7h28" stroke="#ffc19b" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g fill="#8669b3"><use xlink:href="#star" x="86" y="75"/><use xlink:href="#star" x="318" y="44"/></g>
+    <path d="m303 86 17-9m-14 20 18-1m-24 11 9 8" stroke="#fff4d8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 校园音乐会 -->
+  <g id="scene-5">
+    <path fill="#ffebbb" d="M0 0h360v136H0z"/>
+    <circle cx="193" cy="98" r="97" fill="#ffda92"/>
+    <path d="M0 94q78 62 174 16T360 80v56H0" fill="#f4b165"/>
+    <g stroke="#fff7d9" stroke-width="2.5" fill="none">
+      <path id="staff" d="M0 74Q86 42 177 75T360 48"/>
+      <use xlink:href="#staff" y="8"/><use xlink:href="#staff" y="16"/><use xlink:href="#staff" y="24"/>
+    </g>
+    <g fill="#b75440"><use xlink:href="#note" transform="translate(107 63) rotate(-12)"/><use xlink:href="#note" transform="translate(292 99) rotate(14) scale(.85)"/></g>
+    <g transform="translate(206 83) rotate(49)">
+      <path d="M-10-14v-64h20v64" fill="#6e413f"/>
+      <path d="M-13-68v-30l13-6 13 6v30" fill="#87483e"/>
+      <path d="M-17-92h34m-34 10h34" stroke="#5f3841" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0-26q26 0 28 19Q27 5 37 17Q51 48 19 58Q0 66-20 58Q-53 46-37 18Q-28 7-28-8Q-27-26 0-26" fill="#994637"/>
+      <path d="M0-28q25 0 25 20Q25 4 34 15Q49 40 18 53Q0 59-18 53Q-49 40-34 15Q-25 4-25-8Q-25-28 0-28" fill="#e3783b"/>
+      <circle r="18" fill="#ffd795"/><circle r="14" fill="#56323e"/>
+      <path d="M-17 34h34" stroke="#593643" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-4-85V34M0-85V34M4-85V34" stroke="#fff1ae" stroke-width="1.1"/>
+    </g>
+    <g fill="#fff"><use xlink:href="#star" x="162" y="33"/><use xlink:href="#star" x="320" y="28"/></g>
+  </g>
+
+  <!-- 自习室书桌 -->
+  <g id="scene-6">
+    <path fill="#f9dec7" d="M0 0h360v136H0z"/>
+    <path d="M34 136a121 121 0 0 1 242 0" fill="#fff0d0"/>
+    <path d="M267 0h93v107h-93" fill="#f6ae82"/>
+    <path d="M275 0h85v99h-85" fill="#82aabc"/>
+    <circle cx="338" cy="29" r="15" fill="#ffde91"/>
+    <path d="m274 71 29-14 24 12 33-19v49h-86" fill="#638c9c"/>
+    <path d="M316 0v102m-41-55h85" stroke="#ffe7c5" stroke-width="5"/>
+    <path d="M0 108h360v28H0z" fill="#df9065"/>
+    <path d="M0 114h360" stroke="#f4ad78" stroke-width="3"/>
+    <path d="M93 57 55 108h130l-45-69" fill="#fffae2"/>
+    <g stroke="#454454" stroke-width="6" fill="none">
+      <path d="m184 107 15-79-64-2"/>
+      <path d="M164 107h37" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <circle cx="198" cy="28" r="8" fill="#bf4a37"/><circle cx="198" cy="28" r="3" fill="#ffe9bf"/>
+    <g transform="translate(130 35) rotate(21)">
+      <circle cy="19" r="11" fill="#ffc34f"/>
+      <rect x="-8" y="-21" width="16" height="15" rx="4" fill="#943c35"/>
+      <path d="M-31 19  -18-5Q0-24 18-5L31 19" fill="#d4523d"/>
+      <path d="M-31 19h62" stroke="#a54036" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-12-4-22 11" stroke="#ff9871" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(245 95)">
+      <rect x="-45" y="-2" width="94" height="20" rx="5" fill="#2e6970"/>
+      <path d="M-29 2H49v12h-78Q-36 8-29 2" fill="#ffefcd"/>
+      <rect x="-36" y="-20" width="92" height="18" rx="4" fill="#cf5945"/>
+      <path d="M-36-16h70q5 5 0 10h-70" fill="#fff6e2"/>
+      <g transform="rotate(-5 20 -26)">
+        <rect x="-49" y="-36" width="88" height="14" rx="4" fill="#e59a37"/>
+        <path d="M-36-33h75v8h-75" fill="#fff6db"/>
+      </g>
+    </g>
+    <path d="M307 87q-3-18-14-29 16 0 20 21-1-21 13-28 6 23-8 32 13-14 22-8l-21 15" fill="#32766b"/>
+    <path d="M303 84h29l-5 24h-20" fill="#ffe6b5"/>
+    <path d="M74 112q26-19 65-4 31-15 63 4l7 11H65Z" fill="#8f3c32"/>
+    <path d="M72 108q36-15 67-2v15q-27-11-71-1M139 106q30-14 59 0l9 14q-44-10-68 1" fill="#fff7dd"/>
+    <path d="M82 108q27-9 49 1m16 0q23-10 44-3" stroke="#efbd85" stroke-width="2" fill="none"/>
+    <g fill="#e69c42"><use xlink:href="#star" x="74" y="81"/><use xlink:href="#star" x="227" y="37"/></g>
+  </g>
+</svg>

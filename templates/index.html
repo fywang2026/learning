@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="list-head">
+    <h1>近期活动 <small id="count" aria-live="polite">共 {{ activities|length }} 场</small></h1>
+    <label class="search">
+      {{ icon('search') }}
+      <input id="filter" type="search" placeholder="搜索活动名称或地点" aria-label="搜索活动名称或地点">
+    </label>
+  </div>
+  <div class="events">
+    {% for activity in activities %}
+      <a class="card event" href="{{ url_for('detail', activity_id=activity.id) }}"
+         data-search="{{ activity.name }} {{ activity.place }}">
+        {{ poster(activity) }}
+        <div class="event-info">
+          <h2>{{ activity.name }}</h2>
+          <p>{{ icon('calendar') }}{{ activity.date }}</p>
+          <p>{{ icon('pin') }}{{ activity.place }}</p>
+          <div class="card-foot">
+            <span>{{ icon('people') }}{{ counts.get(activity.id, 0) }} 人已报名</span>
+            <strong>查看详情 {{ icon('arrow') }}</strong>
+          </div>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+  <p id="empty" class="empty" {% if activities %}hidden{% endif %}>
+    {% if activities %}没有找到匹配的活动，试试其他关键词。{% else %}暂时没有活动。{% endif %}
+  </p>
+  <script>
+    const cards = document.querySelectorAll('.event');
+    document.getElementById('filter').addEventListener('input', function () {
+      const query = this.value.trim().toLowerCase();
+      let total = 0;
+      for (const card of cards) {
+        card.hidden = !card.dataset.search.toLowerCase().includes(query);
+        if (!card.hidden) total++;
+      }
+      document.getElementById('count').textContent = '共 ' + total + ' 场';
+      document.getElementById('empty').hidden = total > 0;
+    });
+  </script>
+{% endblock %}

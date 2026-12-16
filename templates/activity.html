@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ activity.name }}{% endblock %}
+{% block content %}
+  <a class="back" href="{{ url_for('index') }}">{{ icon('back') }} 返回活动列表</a>
+  <div class="details">
+    <article class="card detail">
+      {{ poster(activity) }}
+      <div class="detail-body">
+        <h1>{{ activity.name }}</h1>
+        <dl>
+          <dt>{{ icon('calendar') }}活动时间</dt><dd>{{ activity.date }}</dd>
+          <dt>{{ icon('pin') }}活动地点</dt><dd>{{ activity.place }}</dd>
+          <dt>{{ icon('host') }}主办单位</dt><dd>{{ activity.host }}</dd>
+        </dl>
+        <h2>活动介绍</h2>
+        <p class="intro">{{ activity.intro }}</p>
+      </div>
+    </article>
+    <section class="card registration" aria-labelledby="signup-title">
+      <h2 id="signup-title">{{ icon('form') }}活动报名</h2>
+      {% for category, message in get_flashed_messages(with_categories=true) %}
+        <p class="notice {{ category }}" role="{{ 'alert' if category == 'error' else 'status' }}">
+          {{ icon('alert' if category == 'error' else 'check') }}{{ message }}
+        </p>
+      {% endfor %}
+      <form action="{{ url_for('signup', activity_id=activity.id) }}" method="post">
+        <div class="field">
+          <label for="name">姓名</label>
+          <input name="name" id="name" placeholder="请输入姓名" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="student_id">学号</label>
+          <input name="student_id" id="student_id" type="text" inputmode="numeric" placeholder="请输入学号" required>
+        </div>
+        <div class="field">
+          <label for="college">学院</label>
+          <input name="college" id="college" placeholder="请输入所在学院" required>
+        </div>
+        <button type="submit" class="primary">提交报名</button>
+      </form>
+      <div class="members">
+        <h3>{{ icon('people') }}已报名 <span>{{ members|length }} 人</span></h3>
+        {% if members %}
+          <ul>{% for name in members %}<li>{{ name }}</li>{% endfor %}</ul>
+        {% else %}
+          <p>暂时还没有人报名</p>
+        {% endif %}
+      </div>
+    </section>
+  </div>
+{% endblock %}

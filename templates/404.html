@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}找不到页面{% endblock %}
+{% block content %}
+  <section class="empty">
+    <strong>404</strong>
+    <h1>没有找到这个页面</h1>
+    <p>活动可能已下架，或链接有误。</p>
+    <a class="back" href="{{ url_for('index') }}">{{ icon('back') }}返回活动列表</a>
+  </section>
+{% endblock %}
