@@ -40,11 +40,15 @@
         <button type="submit" class="primary">提交报名</button>
       </form>
       <div class="members">
+        {% if request.endpoint == 'signup' %}
+        <a class="back" href="{{ url_for('detail', activity_id=activity.id) }}">{{ icon('people') }}查看已报名名单</a>
+        {% else %}
         <h3>{{ icon('people') }}已报名 <span>{{ members|length }} 人</span></h3>
         {% if members %}
           <ul>{% for name in members %}<li>{{ name }}</li>{% endfor %}</ul>
         {% else %}
           <p>暂时还没有人报名</p>
+        {% endif %}
         {% endif %}
       </div>
     </section>
